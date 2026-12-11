@@ -1,0 +1,31 @@
+
+body {
+    background: #eef4fa;
+    color: #19365b;
+    font-family: Arial;
+    text-align: center;
+}
+
+div {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+input {
+    padding: 10px;
+    margin: 8px;
+}
+
+button {
+    background: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.hidden {
+    display: none;
+}
