@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Furniture Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Furniture Order</h1>
+
+<div id="daftar">
+    <h2>Daftar Akun</h2>
+    <input id="nama" placeholder="Nama">
+    <input id="user" placeholder="Username">
+    <input id="pass" placeholder="Password">
+    <button onclick="daftar()">Daftar</button>
+</div>
+
+<div id="login">
+    <h2>Login</h2>
+    <input id="username" placeholder="Username">
+    <input id="password" placeholder="Password">
+    <button onclick="login()">Masuk</button>
+</div>
+
+<div id="home" class="hidden">
+    <h2>Welcome di Dunia Elf</h2>
+    <p id="salam"></p>
+
+    <button onclick="pesan('Kursi')">Pesan Kursi</button>
+    <button onclick="pesan('Meja')">Pesan Meja</button>
+
+    <p id="hasil"></p>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
